@@ -12,6 +12,7 @@ the same name. A repository overrides a default by adding its own copy.
 | [`SECURITY.md`](SECURITY.md) | How to report a vulnerability privately |
 | [`PULL_REQUEST_TEMPLATE.md`](PULL_REQUEST_TEMPLATE.md) | Default pull request description |
 | [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE/) | Default issue forms |
+| [`profile/`](profile/) | The organization's public profile page: [`README.md`](profile/README.md) and its artwork in [`assets/`](profile/assets/) |
 
 This repository is public so that GitHub can apply these defaults. The other repositories stay private, and nothing
 here describes the product.

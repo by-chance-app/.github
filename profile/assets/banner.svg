@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">bychance.</title>
+  <desc id="desc">The bychance. wordmark over a starry violet night sky, with two points of light drifting along orbits
+    that cross.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#120E1E"/>
+      <stop offset="0.55" stop-color="#1D1631"/>
+      <stop offset="1" stop-color="#2B1F4D"/>
+    </linearGradient>
+    <linearGradient id="swoosh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B59AF1" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#B59AF1"/>
+      <stop offset="0.8" stop-color="#F39CB8"/>
+      <stop offset="1" stop-color="#F39CB8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="orbitA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B59AF1" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#B59AF1" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#B59AF1" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="orbitB" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#F39CB8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#F39CB8" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#F39CB8" stop-opacity="0.08"/>
+    </linearGradient>
+    <radialGradient id="spark" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.35" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur-xl" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="60"/>
+    </filter>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <mask id="crescent">
+      <circle cx="1166" cy="86" r="30" fill="#fff"/>
+      <circle cx="1180" cy="76" r="27" fill="#000"/>
+    </mask>
+    <clipPath id="card"><rect width="1280" height="420" rx="28"/></clipPath>
+  </defs>
+
+  <style>
+    .twinkle { animation: twinkle 4.8s ease-in-out infinite; }
+    .t2 { animation-delay: -1.2s; animation-duration: 5.6s; }
+    .t3 { animation-delay: -2.6s; animation-duration: 3.9s; }
+    .t4 { animation-delay: -3.7s; animation-duration: 6.4s; }
+    @keyframes twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+
+    .drift { animation: drift 14s linear infinite; }
+    .d2 { animation-delay: -4s; animation-duration: 17s; }
+    .d3 { animation-delay: -9s; animation-duration: 12s; }
+    .d4 { animation-delay: -6s; animation-duration: 19s; }
+    @keyframes drift {
+      0% { transform: translate(0, 0); opacity: 0; }
+      15% { opacity: 0.9; }
+      85% { opacity: 0.6; }
+      100% { transform: translate(-60px, -220px); opacity: 0; }
+    }
+
+    .breathe { animation: breathe 9s ease-in-out infinite; }
+    @keyframes breathe { 0%, 100% { opacity: 0.55; } 50% { opacity: 0.85; } }
+
+    .travel-a {
+      offset-path: path("M 660 0 a 300 86 0 1 0 600 0 a 300 86 0 1 0 -600 0");
+      animation: travel 16s linear infinite;
+    }
+    .travel-b {
+      offset-path: path("M 660 0 a 300 86 0 1 0 600 0 a 300 86 0 1 0 -600 0");
+      animation-direction: reverse;
+      animation: travel 16s linear infinite;
+      animation-delay: -5s;
+    }
+    @keyframes travel { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .twinkle, .drift, .breathe, .travel-a, .travel-b { animation: none; }
+      .drift { opacity: 0.7; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="420" fill="url(#sky)"/>
+
+    <!-- Atmosphere -->
+    <g filter="url(#blur-xl)">
+      <circle class="breathe" cx="980" cy="170" r="210" fill="#B59AF1" opacity="0.55"/>
+      <circle cx="1150" cy="400" r="170" fill="#F39CB8" opacity="0.4"/>
+      <circle cx="140" cy="-20" r="160" fill="#6F57B8" opacity="0.45"/>
+    </g>
+
+    <!-- Stars -->
+    <g fill="#F7F3FC">
+      <circle class="twinkle" cx="62" cy="48" r="1.6"/>
+      <circle class="twinkle t3" cx="188" cy="92" r="1.1"/>
+      <circle cx="262" cy="34" r="1"/>
+      <circle class="twinkle t2" cx="402" cy="70" r="1.4"/>
+      <circle cx="520" cy="28" r="1.1"/>
+      <circle class="twinkle t4" cx="612" cy="112" r="1.8"/>
+      <circle cx="708" cy="54" r="1"/>
+      <circle class="twinkle" cx="806" cy="24" r="1.3"/>
+      <circle cx="872" cy="96" r="0.9"/>
+      <circle class="twinkle t3" cx="944" cy="44" r="1.5"/>
+      <circle cx="1030" cy="30" r="1"/>
+      <circle class="twinkle t2" cx="1092" cy="132" r="1.2"/>
+      <circle cx="1238" cy="40" r="1.4"/>
+      <circle class="twinkle t4" cx="1222" cy="150" r="1"/>
+      <circle cx="40" cy="186" r="1"/>
+      <circle class="twinkle t2" cx="96" cy="356" r="1.3"/>
+      <circle cx="232" cy="388" r="0.9"/>
+      <circle class="twinkle t3" cx="498" cy="372" r="1.2"/>
+      <circle cx="560" cy="196" r="0.9"/>
+      <circle class="twinkle" cx="700" cy="392" r="1.4"/>
+      <circle cx="770" cy="250" r="1"/>
+      <circle class="twinkle t4" cx="1254" cy="262" r="1.2"/>
+      <circle cx="1188" cy="356" r="1"/>
+      <circle cx="356" cy="160" r="0.8"/>
+    </g>
+    <!-- Four-point sparkles -->
+    <g fill="#F7F3FC">
+      <path class="twinkle t2" d="M 612 104 l 2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2 z" transform="translate(0 -6)"/>
+      <path class="twinkle t4" d="M 944 36 l 2.4 7 7 2.4 -7 2.4 -2.4 7 -2.4 -7 -7 -2.4 7 -2.4 z"/>
+      <path class="twinkle" d="M 1222 142 l 1.8 5 5 1.8 -5 1.8 -1.8 5 -1.8 -5 -5 -1.8 5 -1.8 z"/>
+    </g>
+
+    <!-- Crescent -->
+    <circle cx="1166" cy="86" r="44" fill="#F7F3FC" opacity="0.07"/>
+    <rect x="1120" y="40" width="100" height="100" fill="#F7F3FC" opacity="0.92" mask="url(#crescent)"/>
+
+    <!-- Two orbits that cross -->
+    <g transform="translate(0 214) rotate(-13 960 0)">
+      <path d="M 660 0 a 300 86 0 1 0 600 0 a 300 86 0 1 0 -600 0" fill="none" stroke="url(#orbitA)" stroke-width="1.6"/>
+      <circle class="travel-a" cx="0" cy="0" r="5" fill="#D8C5FF" filter="url(#glow)"/>
+    </g>
+    <g transform="translate(0 214) rotate(13 960 0)">
+      <path d="M 660 0 a 300 86 0 1 0 600 0 a 300 86 0 1 0 -600 0" fill="none" stroke="url(#orbitB)" stroke-width="1.6" stroke-dasharray="2 7"/>
+      <circle class="travel-b" cx="0" cy="0" r="5" fill="#F39CB8" filter="url(#glow)"/>
+    </g>
+    <circle cx="905" cy="80" r="26" fill="url(#spark)" opacity="0.18"/>
+
+    <!-- Drifting motes -->
+    <g>
+      <circle class="drift" cx="760" cy="400" r="2.4" fill="#F39CB8"/>
+      <circle class="drift d2" cx="930" cy="430" r="1.8" fill="#B59AF1"/>
+      <circle class="drift d3" cx="1080" cy="420" r="2.2" fill="#F4CB77"/>
+      <circle class="drift d4" cx="1200" cy="440" r="1.6" fill="#F39CB8"/>
+      <circle class="drift d3" cx="620" cy="450" r="1.6" fill="#B59AF1"/>
+    </g>
+
+    <!-- Wordmark -->
+    <text x="92" y="228"
+      font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+      font-size="120" font-weight="800" letter-spacing="-4" fill="#F7F3FC">bychance<tspan
+      fill="#F39CB8">.</tspan></text>
+    <path d="M 96 262 C 260 248, 420 250, 560 262" fill="none" stroke="url(#swoosh)" stroke-width="3"
+      stroke-linecap="round"/>
+    <text x="96" y="320"
+      font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+      font-size="30" font-weight="500" fill="#C9BEDB">Some things happen by chance.</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1278.5" height="418.5" rx="27.5" fill="none" stroke="#DCCDFF" stroke-opacity="0.2"
+    stroke-width="1.5"/>
+</svg>
