@@ -44,6 +44,13 @@ includes:
 Every CI check must be green before merging. On the free plan, private repositories have no branch protection, so this
 is enforced by convention.
 
+## Merging
+
+Every repository merges pull requests with a **merge commit**; squash and rebase merging are turned off. The merge
+commit takes the pull request title as its subject and the pull request description as its body, so the title must be
+a valid commit subject. Every commit in the pull request also lands on `main` unchanged, so each one must follow
+[`COMMIT_CONVENTION.md`](COMMIT_CONVENTION.md).
+
 ## Coding conventions
 
 - Follow the style, architecture, and tooling already present in the repository.

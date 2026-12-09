@@ -42,6 +42,9 @@ git log --format=%s | grep -oE '^[a-z]+\([^)]+\)' | sort | uniq -c | sort -rn
 4. Never add a `Co-Authored-By:` trailer for an AI agent; remove it if a tool inserts one.
 5. Reference an issue in the footer: `Closes #42` in the same repository, `Closes by-chance-app/<repo>#42` in another.
 6. Breaking changes: add `!` after the type or scope, and a `BREAKING CHANGE:` footer that says how to migrate.
+7. Pull requests are merged with a merge commit whose subject is the pull request title, and every commit in the pull
+   request lands on `main` unchanged: the title and each commit must be valid. Clean up work-in-progress commits
+   before merging.
 
 ## Examples
 
