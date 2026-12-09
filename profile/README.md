@@ -37,9 +37,4 @@
 
 <br>
 
-<p align="center">
-  <img src="assets/palette.svg" width="100%"
-    alt="The bychance. palette: Night, Dusk, Lavender, Coral, Gold, Mint and Mist">
-</p>
-
 <p align="center"><sub>bychance. · made with care</sub></p>
