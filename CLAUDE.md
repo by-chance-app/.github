@@ -19,6 +19,10 @@ repository that lacks its own copy, which only works while this repository is pu
 - A rule that applies to one repository only belongs in that repository's `README.md` or `CLAUDE.md`, not here.
 - **Markdown:** CommonMark, sentence-case headings, lines under 120 characters where practical.
 
+## Tests
+
+No pull request runs the unit tests. They run once a day, on `main`, in the daily build.
+
 ## Commits
 
 Follow [`COMMIT_CONVENTION.md`](COMMIT_CONVENTION.md).
